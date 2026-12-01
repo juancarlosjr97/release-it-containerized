@@ -3,6 +3,12 @@
 This changelog is updated automatically using release-it.
 
 
+## [2.2.28](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.27...2.2.28) (2026-12-01)
+
+### Bug Fixes
+
+* correct Alpine libssl3 package pin ([3c735a3](https://github.com/juancarlosjr97/release-it-containerized/commit/3c735a3819647d692839991b939ec4fa235758c5))
+
 ## [2.2.27](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.26...2.2.27) (2026-11-20)
 
 ### Bug Fixes
