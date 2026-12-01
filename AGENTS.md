@@ -51,7 +51,7 @@ chore(deps): update node.js to v24.11.1
 ### Dockerfile
 
 - Always pin package versions using `ENV` variables with the `# renovate:` annotation so Renovate can update them automatically
-- Use the `# renovate: datasource=repology depName=alpine_3_23/<package> versioning=loose` comment format before each `ENV` declaration — update `alpine_3_23` to match the Alpine version in the base image tag when the base image changes
+- Use the `# renovate: datasource=repology depName=alpine_3_24/<package> versioning=loose` comment format before each `ENV` declaration — update `alpine_3_24` to match the Alpine version in the base image tag when the base image changes
 - Keep the Node.js base image pinned by both tag and digest (SHA256)
 - Packages are installed using `apk add --no-cache` with pinned versions
 
@@ -87,12 +87,12 @@ Never use floating tags like `@v1`, `@latest`, or branch references.
 ├── LICENSE                  # MIT License
 ├── AGENTS.md                # This file
 ├── .agents/                      # Symlinks to .github/agents/ agent files
-│   └── MAINTENANCE.AGENT.md      # → ../.github/agents/MAINTENANCE.AGENT.md
+│   └── maintenance.agent.md      # → ../.github/agents/maintenance.agent.md
 └── .github/
     ├── CODEOWNERS                # Code ownership definitions
     ├── copilot-instructions.md   # Copilot reference (points to this file)
     ├── agents/                   # Agent definition files
-    │   └── MAINTENANCE.AGENT.md  # Maintenance agent instructions
+    │   └── maintenance.agent.md  # Maintenance agent instructions
     └── workflows/                # GitHub Actions workflows
         ├── local-test-workflow.yaml  # Reusable test workflow
         ├── package.yaml              # Docker image packaging/publishing
@@ -126,4 +126,4 @@ This repository defines a set of agent roles.
 
 | Agent | Description | Definition |
 |---|---|---|
-| `maintenance` | Performs regular security and dependency updates | [.github/agents/MAINTENANCE.AGENT.md](.github/agents/MAINTENANCE.AGENT.md) |
+| `maintenance` | Performs regular security and dependency updates | [.github/agents/maintenance.agent.md](.github/agents/maintenance.agent.md) |

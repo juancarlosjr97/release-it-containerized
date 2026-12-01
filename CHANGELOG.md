@@ -3,6 +3,174 @@
 This changelog is updated automatically using release-it.
 
 
+## [2.2.28](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.27...2.2.28) (2026-12-01)
+
+### Bug Fixes
+
+* correct Alpine libssl3 package pin ([3c735a3](https://github.com/juancarlosjr97/release-it-containerized/commit/3c735a3819647d692839991b939ec4fa235758c5))
+
+## [2.2.27](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.26...2.2.27) (2026-11-20)
+
+### Bug Fixes
+
+* update Alpine OpenSSL package ([f206154](https://github.com/juancarlosjr97/release-it-containerized/commit/f2061540a6d3b21b702541b9ccb4286b0f2b3952))
+
+## [2.2.26](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.25...2.2.26) (2026-11-17)
+
+### Chores
+
+* **deps:** update node.js to v26.13.1 ([#376](https://github.com/juancarlosjr97/release-it-containerized/issues/376)) ([c4a95a8](https://github.com/juancarlosjr97/release-it-containerized/commit/c4a95a869cbdfbe956a52bdc008b1179089121ff))
+
+## [2.2.25](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.24...2.2.25) (2026-11-11)
+
+### Bug Fixes
+
+* update Alpine git package pin ([#377](https://github.com/juancarlosjr97/release-it-containerized/issues/377)) ([0fdee2f](https://github.com/juancarlosjr97/release-it-containerized/commit/0fdee2fed9376021342d674b8e138172d5b090ce))
+
+## [2.2.24](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.23...2.2.24) (2026-11-10)
+
+### Chores
+
+* **deps:** update docker/login-action action to v4.8.0 ([#375](https://github.com/juancarlosjr97/release-it-containerized/issues/375)) ([814505f](https://github.com/juancarlosjr97/release-it-containerized/commit/814505ff6413e2aff802c0b96bd5b3fd19a74cc5))
+
+## [2.2.23](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.22...2.2.23) (2026-11-07)
+
+### Chores
+
+* update stale OpenSSH package pin ([#374](https://github.com/juancarlosjr97/release-it-containerized/issues/374)) ([b000064](https://github.com/juancarlosjr97/release-it-containerized/commit/b0000641d56e1d323b5f126b9ef5d20b95036b2b))
+
+## [2.2.22](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.21...2.2.22) (2026-11-03)
+
+### Chores
+
+* **deps:** update node.js to v26.13.0 ([#373](https://github.com/juancarlosjr97/release-it-containerized/issues/373)) ([e397472](https://github.com/juancarlosjr97/release-it-containerized/commit/e3974723aebd9f7abd12cf731ce32fa6fc6dea2b))
+
+## [2.2.21](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.20...2.2.21) (2026-10-28)
+
+### Chores
+
+* **deps:** update node.js to v26 ([#372](https://github.com/juancarlosjr97/release-it-containerized/issues/372)) ([4b208f1](https://github.com/juancarlosjr97/release-it-containerized/commit/4b208f1cd2811660a2326dbca598736c390dc43a))
+
+## [2.2.20](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.19...2.2.20) (2026-10-26)
+
+### Chores
+
+* **deps:** update all dependencies ([#370](https://github.com/juancarlosjr97/release-it-containerized/issues/370)) ([8a4d99f](https://github.com/juancarlosjr97/release-it-containerized/commit/8a4d99ff019a80871cfefa8f9b3bc184179a061d))
+
+## [2.2.19](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.18...2.2.19) (2026-10-26)
+
+### Bug Fixes
+
+* update stale curl pin blocking Docker builds ([#369](https://github.com/juancarlosjr97/release-it-containerized/issues/369)) ([ee2ffeb](https://github.com/juancarlosjr97/release-it-containerized/commit/ee2ffeb434368b2a81467a06de57c7785fb65c8d))
+
+## [2.2.18](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.17...2.2.18) (2026-10-25)
+
+### Bug Fixes
+
+* patch musl packages causing image security scan failure ([#368](https://github.com/juancarlosjr97/release-it-containerized/issues/368)) ([4301bac](https://github.com/juancarlosjr97/release-it-containerized/commit/4301bace759236f26efb711449cbbd4b4f4e4781))
+
+## [2.2.17](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.16...2.2.17) (2026-10-21)
+
+### Chores
+
+* upgrade Docker base image to Alpine 3.24 ([afa65bf](https://github.com/juancarlosjr97/release-it-containerized/commit/afa65bfd43e141f11a4a07b322b29eda801e899e)), references [#366](https://github.com/juancarlosjr97/release-it-containerized/issues/366)
+
+## [2.2.16](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.15...2.2.16) (2026-10-20)
+
+### Chores
+
+* **deps:** update node.js to v24.22.0 ([#365](https://github.com/juancarlosjr97/release-it-containerized/issues/365)) ([6540203](https://github.com/juancarlosjr97/release-it-containerized/commit/65402032a229de58db78d810075bd5d1c3d272a5))
+
+## [2.2.15](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.14...2.2.15) (2026-10-19)
+
+### Bug Fixes
+
+* update libexpat pin to restore Docker builds ([#364](https://github.com/juancarlosjr97/release-it-containerized/issues/364)) ([9023f1d](https://github.com/juancarlosjr97/release-it-containerized/commit/9023f1dd4a606d7d39cc960ecc3eed71f2eb0cf4))
+
+## [2.2.14](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.13...2.2.14) (2026-10-12)
+
+### Chores
+
+* **deps:** update all dependencies ([#363](https://github.com/juancarlosjr97/release-it-containerized/issues/363)) ([331119b](https://github.com/juancarlosjr97/release-it-containerized/commit/331119b4ad3e595d61947053e8b5e361dfc9d9bb))
+
+## [2.2.13](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.12...2.2.13) (2026-10-08)
+
+### Chores
+
+* update zlib to address image security scan failure ([#362](https://github.com/juancarlosjr97/release-it-containerized/issues/362)) ([466fde3](https://github.com/juancarlosjr97/release-it-containerized/commit/466fde33e716b130db53726318682765bd1ec0aa))
+
+## [2.2.12](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.11...2.2.12) (2026-10-05)
+
+### Bug Fixes
+
+* pin PCRE2 to 10.49-r0 and verify container package versions ([1724626](https://github.com/juancarlosjr97/release-it-containerized/commit/1724626ba1f8ad8e2671a6a5e3decfa16bd3750f)), closes [#360](https://github.com/juancarlosjr97/release-it-containerized/issues/360)
+
+## [2.2.11](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.10...2.2.11) (2026-09-24)
+
+### Bug Fixes
+
+* update build failure caused by stale Alpine libexpat pin ([#359](https://github.com/juancarlosjr97/release-it-containerized/issues/359)) ([f5224cb](https://github.com/juancarlosjr97/release-it-containerized/commit/f5224cb178efe2a36a1eb4f3a991f534d96a7f11))
+
+## [2.2.10](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.9...2.2.10) (2026-09-23)
+
+### Chores
+
+* **deps:** update node.js to 9ec4a2e ([#358](https://github.com/juancarlosjr97/release-it-containerized/issues/358)) ([2981589](https://github.com/juancarlosjr97/release-it-containerized/commit/29815898c3f5aed73208cc255ec22553c470d793))
+
+## [2.2.9](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.8...2.2.9) (2026-09-20)
+
+### Chores
+
+* **deps:** update docker/build-push-action action to v7.4.0 ([#357](https://github.com/juancarlosjr97/release-it-containerized/issues/357)) ([eb80e72](https://github.com/juancarlosjr97/release-it-containerized/commit/eb80e721b8a77d325c181382190513d482e33bf6))
+
+## [2.2.8](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.7...2.2.8) (2026-09-15)
+
+### Chores
+
+* **deps:** update node.js to v24.21.0 ([#356](https://github.com/juancarlosjr97/release-it-containerized/issues/356)) ([9d9ed7d](https://github.com/juancarlosjr97/release-it-containerized/commit/9d9ed7ddf36187df58b3b4c62f5b4403fc85d493))
+
+## [2.2.7](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.6...2.2.7) (2026-09-05)
+
+### Bug Fixes
+
+* unblock `test / build` by updating stale Alpine curl pin in Dockerfile ([#355](https://github.com/juancarlosjr97/release-it-containerized/issues/355)) ([d8cff0e](https://github.com/juancarlosjr97/release-it-containerized/commit/d8cff0ec1f33c9f73309cc17272d62571751a871))
+
+## [2.2.6](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.5...2.2.6) (2026-09-02)
+
+### Chores
+
+* rename maintenance agent files to lowercase for consistency ([#354](https://github.com/juancarlosjr97/release-it-containerized/issues/354)) ([a810684](https://github.com/juancarlosjr97/release-it-containerized/commit/a810684154354f80c033da5769cef60736ed9e72)), references [#353](https://github.com/juancarlosjr97/release-it-containerized/issues/353)
+
+## [2.2.5](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.4...2.2.5) (2026-09-02)
+
+### Chores
+
+* **deps:** update node.js to v24.20.0 ([#352](https://github.com/juancarlosjr97/release-it-containerized/issues/352)) ([208df62](https://github.com/juancarlosjr97/release-it-containerized/commit/208df629162611aada1a961cabba930972a8ff5e))
+
+## [2.2.4](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.3...2.2.4) (2026-09-02)
+
+### Bug Fixes
+
+* update libexpat pin for Alpine 3.23  [#351](https://github.com/juancarlosjr97/release-it-containerized/issues/351) ([eace509](https://github.com/juancarlosjr97/release-it-containerized/commit/eace5097a28a68d7e5fd7b06b76d1573670e46ba))
+
+## [2.2.3](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.2...2.2.3) (2026-08-28)
+
+### Bug Fixes
+
+* update OpenSSL packages to 3.5.8-r0 ([#350](https://github.com/juancarlosjr97/release-it-containerized/issues/350)) ([fc13db4](https://github.com/juancarlosjr97/release-it-containerized/commit/fc13db48e556ecda568d0965d0bb05d9b9fae795)), references [#349](https://github.com/juancarlosjr97/release-it-containerized/issues/349)
+
+## [2.2.2](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.1...2.2.2) (2026-08-20)
+
+### Bug Fixes
+
+* update libexpat to 2.8.3-r0 to resolve Docker build failure ([#348](https://github.com/juancarlosjr97/release-it-containerized/issues/348)) ([b6413d1](https://github.com/juancarlosjr97/release-it-containerized/commit/b6413d16998729318cc1ea015efa9d86932729e2))
+
+## [2.2.1](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.0...2.2.1) (2026-08-19)
+
+### Bug Fixes
+
+* **docker:** bump sqlite-libs pin for Alpine 3.23 ([ea1e5e3](https://github.com/juancarlosjr97/release-it-containerized/commit/ea1e5e31c3cea1120fa0dec33dba82dd7a38687d))
+
 ## [2.2.0](https://github.com/juancarlosjr97/release-it-containerized/compare/2.1.59...2.2.0) (2026-08-12)
 
 ### Features

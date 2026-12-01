@@ -1,66 +1,42 @@
-FROM docker.io/library/node:24.19.0-alpine3.23@sha256:244cc2b53f46f9e876304391d17682b0ddae9ac33491f4857e25e35a36ba7995
+FROM docker.io/library/node:26.13.1-alpine3.24@sha256:6bd9ab43c0ec0190ca7b2d193906cb8b7edf6e7f4afa43ddeccd6452710bffb5
 
-# renovate: datasource=repology depName=alpine_3_23/bash versioning=loose
-ENV BASH_VERSION="5.3.3-r1"
+# renovate: datasource=repology depName=alpine_3_24/bash versioning=loose
+ENV BASH_VERSION="5.3.9-r1"
 
-# renovate: datasource=repology depName=alpine_3_23/busybox versioning=loose
-ENV BUSYBOX_VERSION="1.37.0-r30"
+# renovate: datasource=repology depName=alpine_3_24/curl versioning=loose
+ENV CURL_VERSION="8.23.0-r0"
 
-# renovate: datasource=repology depName=alpine_3_23/c-ares versioning=loose
-ENV CARES_VERSION="1.34.8-r0"
+# renovate: datasource=repology depName=alpine_3_24/git versioning=loose
+ENV GIT_VERSION="2.54.1-r0"
 
-# renovate: datasource=repology depName=alpine_3_23/curl versioning=loose
-ENV CURL_VERSION="8.20.0-r0"
+# renovate: datasource=repology depName=alpine_3_24/gnupg versioning=loose
+ENV GNUPG_VERSION="2.4.9-r1"
 
-# renovate: datasource=repology depName=alpine_3_23/git versioning=loose
-ENV GIT_VERSION="2.52.0-r0"
+# renovate: datasource=repology depName=alpine_3_24/libssl3 versioning=loose
+ENV LIBSSL3_VERSION="3.5.10-r0"
 
-# renovate: datasource=repology depName=alpine_3_23/gnupg versioning=loose
-ENV GNUPG_VERSION="2.4.9-r0"
+# renovate: datasource=repology depName=alpine_3_24/musl versioning=loose
+ENV MUSL_VERSION="1.2.6-r3"
 
-# renovate: datasource=repology depName=alpine_3_23/libexpat versioning=loose
-ENV LIBEXPAT_VERSION="2.8.2-r0"
+# renovate: datasource=repology depName=alpine_3_24/musl-utils versioning=loose
+ENV MUSL_UTILS_VERSION="1.2.6-r3"
 
-# renovate: datasource=repology depName=alpine_3_23/libcrypto3 versioning=loose
-ENV LIBCRYPTO3_VERSION="3.5.7-r0"
+# renovate: datasource=repology depName=alpine_3_24/openssh versioning=loose
+ENV OPENSSH_VERSION="10.3_p1-r2"
 
-# renovate: datasource=repology depName=alpine_3_23/libssl3 versioning=loose
-ENV LIBSSL3_VERSION="3.5.7-r0"
-
-# renovate: datasource=repology depName=alpine_3_23/libtasn1 versioning=loose
-ENV LIBTASN_VERSION="4.21.0-r0"
-
-# renovate: datasource=repology depName=alpine_3_23/musl versioning=loose
-ENV MUSL_VERSION="1.2.5-r23"
-
-# renovate: datasource=repology depName=alpine_3_23/musl-utils versioning=loose
-ENV MUSL_UTILS_VERSION="1.2.5-r23"
-
-# renovate: datasource=repology depName=alpine_3_23/openssh versioning=loose
-ENV OPENSSH_VERSION="10.2_p1-r0"
-
-# renovate: datasource=repology depName=alpine_3_23/sqlite-libs versioning=loose
-ENV SQLITE_LIBS_VERSION="3.51.2-r0"
-
-# renovate: datasource=repology depName=alpine_3_23/zlib versioning=loose
-ENV ZLIB_VERSION="1.3.2-r0"
+# renovate: datasource=repology depName=alpine_3_24/zlib versioning=loose
+ENV ZLIB_VERSION="1.4-r0"
 
 RUN apk update && \
     apk add --no-cache \
     bash="${BASH_VERSION}" \
-    busybox="${BUSYBOX_VERSION}" \
-    c-ares="${CARES_VERSION}" \
     curl="${CURL_VERSION}" \
     git="${GIT_VERSION}" \
     gnupg="${GNUPG_VERSION}" \
-    libexpat="${LIBEXPAT_VERSION}" \
-    libcrypto3="${LIBCRYPTO3_VERSION}" \
     libssl3="${LIBSSL3_VERSION}" \
-    libtasn1="${LIBTASN_VERSION}" \
     musl="${MUSL_VERSION}" \
     musl-utils="${MUSL_UTILS_VERSION}" \
     openssh="${OPENSSH_VERSION}" \
-    sqlite-libs="${SQLITE_LIBS_VERSION}" \
     zlib="${ZLIB_VERSION}"
 
 # renovate: datasource=npm depName=release-it versioning=npm
