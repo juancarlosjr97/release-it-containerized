@@ -3,6 +3,9 @@ FROM docker.io/library/node:26.13.1-alpine3.24@sha256:6bd9ab43c0ec0190ca7b2d1939
 # renovate: datasource=repology depName=alpine_3_24/bash versioning=loose
 ENV BASH_VERSION="5.3.9-r1"
 
+# renovate: datasource=repology depName=alpine_3_24/busybox versioning=loose
+ENV BUSYBOX_VERSION="1.37.0-r32"
+
 # renovate: datasource=repology depName=alpine_3_24/curl versioning=loose
 ENV CURL_VERSION="8.23.0-r0"
 
@@ -30,6 +33,8 @@ ENV ZLIB_VERSION="1.4-r0"
 RUN apk update && \
     apk add --no-cache \
     bash="${BASH_VERSION}" \
+    busybox="${BUSYBOX_VERSION}" \
+    busybox-binsh="${BUSYBOX_VERSION}" \
     curl="${CURL_VERSION}" \
     git="${GIT_VERSION}" \
     gnupg="${GNUPG_VERSION}" \
@@ -37,6 +42,7 @@ RUN apk update && \
     musl="${MUSL_VERSION}" \
     musl-utils="${MUSL_UTILS_VERSION}" \
     openssh="${OPENSSH_VERSION}" \
+    ssl_client="${BUSYBOX_VERSION}" \
     zlib="${ZLIB_VERSION}"
 
 WORKDIR /app
