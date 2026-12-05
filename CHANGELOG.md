@@ -3,6 +3,12 @@
 This changelog is updated automatically using release-it.
 
 
+## [2.2.29](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.28...2.2.29) (2026-12-05)
+
+### Bug Fixes
+
+* upgrade vulnerable BusyBox packages ([91cb26c](https://github.com/juancarlosjr97/release-it-containerized/commit/91cb26cde778bfd87d00a4ed8d5fd62690de2a16)), references [#381](https://github.com/juancarlosjr97/release-it-containerized/issues/381)
+
 ## [2.2.28](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.27...2.2.28) (2026-12-01)
 
 ### Bug Fixes
