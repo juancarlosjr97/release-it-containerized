@@ -4,7 +4,7 @@ FROM docker.io/library/node:26.15.0-alpine3.24@sha256:5ad993aa6dbdfde1ee44f2e9d3
 ENV BASH_VERSION="5.3.9-r1"
 
 # renovate: datasource=repology depName=alpine_3_24/busybox versioning=loose
-ENV BUSYBOX_VERSION="1.37.0-r32"
+ENV BUSYBOX_VERSION="1.37.0-r35"
 
 # renovate: datasource=repology depName=alpine_3_24/curl versioning=loose
 ENV CURL_VERSION="8.23.0-r0"
