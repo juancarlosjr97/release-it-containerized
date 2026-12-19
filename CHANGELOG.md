@@ -3,6 +3,12 @@
 This changelog is updated automatically using release-it.
 
 
+## [2.2.32](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.31...2.2.32) (2026-12-19)
+
+### Bug Fixes
+
+* update busybox to v1.37.0-r35 ([#385](https://github.com/juancarlosjr97/release-it-containerized/issues/385)) ([0e1edc0](https://github.com/juancarlosjr97/release-it-containerized/commit/0e1edc0d09d73ddb491f8959058675f9bbc54011))
+
 ## [2.2.31](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.30...2.2.31) (2026-12-15)
 
 ### Chores
