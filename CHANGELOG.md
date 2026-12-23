@@ -3,6 +3,12 @@
 This changelog is updated automatically using release-it.
 
 
+## [2.2.33](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.32...2.2.33) (2026-12-23)
+
+### Chores
+
+* **deps:** update node.js to v26.15.1 ([#386](https://github.com/juancarlosjr97/release-it-containerized/issues/386)) ([46f7c69](https://github.com/juancarlosjr97/release-it-containerized/commit/46f7c6928f12a9c237a49ae33f8285225b2f161a))
+
 ## [2.2.32](https://github.com/juancarlosjr97/release-it-containerized/compare/2.2.31...2.2.32) (2026-12-19)
 
 ### Bug Fixes
